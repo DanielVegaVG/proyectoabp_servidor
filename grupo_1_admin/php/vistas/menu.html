@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Principal - Seven Days</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <h2>MENÚ PRINCIPAL</h2>
+        
+        <div class="menus">
+            <div class="menu">
+                <a href="index.php?controlador=CDialogos&metodo=mostrarInfoDialogos">GESTIONAR DIALOGOS</a>
+                <a href="index.php?controlador=CPersonajes&metodo=mostrarInfoPersonaje">GESTIONAR PERSONAJES</a>
+                <a href="index.php?controlador=CMisiones&metodo=mostrarMenuMisiones">GESTIONAR MISIONES</a>
+            </div>
+
+            <div class="menu">
+                <a href="index.php?controlador=CObjetos&metodo=mostrarInfoObjetos">GESTIONAR OBJETOS</a>
+                <a href="index.php?controlador=CLugares&metodo=mostrarInfoLugares">GESTIONAR LUGARES</a>
+            </div>
+        </div>
+
+
+        <a id="cerrar" href="./index.php?controlador=CPartidas&metodo=cerrarSesion">CERRAR SESIÓN</a>
+
+    </main>
+
+</body>
+</html>
